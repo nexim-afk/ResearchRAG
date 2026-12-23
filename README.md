@@ -103,6 +103,14 @@ ResearchRAG helps users analyse research papers and documents by uploading PDF a
 - `manage.py` – Django management utility
 - `requirements.txt` – Python dependencies
 
+## Limitations
+
+- Large documents may take longer to process.
+- Multi-document retrieval may not always be consistent.
+- OCR accuracy depends on image quality.
+- Scanned PDF text extraction is limited.
+- Gemini API availability and usage limits may affect    responses.
+
 ## Security
 
 API keys and sensitive environment variables are stored in `.env` and are not included in the repository.
