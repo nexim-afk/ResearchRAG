@@ -10,6 +10,12 @@ ResearchRAG helps users analyse research papers and documents by uploading PDF a
 
 [Watch the ResearchRAG Demo on YouTube](https://youtu.be/iv--fEkga_M)
 
+## Live Demo
+
+**[Open ResearchRAG Live Demo](https://away-convertible-channels-clouds.trycloudflare.com/documents/)**
+
+*Note: This is a temporary demo link. The application is accessible only while the hosting computer and server are running.*
+
 ## Key Features
 
 - **Document Upload:** Upload PDF and PPTX research documents.
