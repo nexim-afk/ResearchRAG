@@ -4,6 +4,12 @@
 
 ResearchRAG helps users analyse research papers and documents by uploading PDF and PPTX files and asking questions in natural language. It retrieves relevant information from the uploaded documents and generates context-aware answers using AI.
 
+## Project Demo
+
+[![Watch ResearchRAG Demo](https://img.youtube.com/vi/iv--fEkga_M/0.jpg)](https://youtu.be/iv--fEkga_M)
+
+[Watch the ResearchRAG Demo on YouTube](https://youtu.be/iv--fEkga_M)
+
 ## Key Features
 
 - **Document Upload:** Upload PDF and PPTX research documents.
