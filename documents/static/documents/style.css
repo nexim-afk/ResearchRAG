@@ -1,0 +1,281 @@
+body {
+    background: linear-gradient(
+        120deg,
+        #dff3ff,
+        #e4f8ef,
+        #bff5ed,
+        #e8eaff,
+        #dff3ff
+    );
+
+    background-size: 400% 400%;
+    animation: aurora 12s ease infinite;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    color: #354b65;
+}
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #dce7f2;
+    box-shadow: 0 10px 35px rgba(40, 70, 100, 0.10);
+}
+.header {
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: #f5f9fd;
+    border-radius: 12px;
+    border: 1px solid #e1eaf4;
+}
+.brand {
+    color: #7189a5;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.header h1 {
+    color: #263f63;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.intro {
+    color: #77869a;
+    font-size: 15px;
+}
+
+
+h2 {
+    color: #263f63;
+    font-size: 22px;
+}
+
+p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.section-label {
+    color: #6885a8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+
+
+.upload-card {
+    background-color: #f5f8fc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce7f2;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+
+input[type="file"] {
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #dce7f2;
+    border-radius: 8px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+
+
+
+button {
+    background-color: #5278a8;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #365b8c;
+}
+
+
+
+
+.upload-card form {
+    margin-top: 20px;
+}
+
+.upload-card button {
+    margin-left: 8px;
+}
+
+
+
+
+.pdf-name {
+    background-color: #edf4fb;
+    padding: 15px;
+    border: 1px solid #dce7f2;
+    border-radius: 8px;
+    color: #354f70;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+
+
+
+.question-card {
+    background-color: #f5f8fc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce7f2;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.question-card form {
+    margin-top: 20px;
+}
+
+.question-card input {
+    width: 65%;
+    padding: 11px;
+    border: 1px solid #cbd9e8;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.question-card input:focus {
+    outline: 2px solid #8eadd0;
+}
+
+.question-card button {
+    margin-left: 8px;
+}
+
+
+
+
+.answer-section {
+    margin-top: 30px;
+}
+
+.answer {
+    background-color: #f8faff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce7f2;
+    color: #354b65;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+}
+
+.answer h2 {
+    color: #365b8c;
+    font-size: 19px;
+}
+
+.answer p {
+    color: #46566b;
+}
+
+.answer li {
+    margin-bottom: 8px;
+}
+
+
+
+
+.footer {
+    text-align: center;
+    color: #8795a7;
+    font-size: 12px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #e1eaf4;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .upload-card,
+    .question-card {
+        padding: 18px;
+    }
+
+    .upload-card input,
+    .upload-card button,
+    .question-card input,
+    .question-card button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    .answer {
+        padding: 15px;
+    }
+
+}
+
+
+
+
+@keyframes aurora {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+
+.upload-card,
+.question-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upload-card:hover,
+.question-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(40, 70, 100, 0.15);
+}

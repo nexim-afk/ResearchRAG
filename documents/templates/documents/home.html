@@ -1,0 +1,122 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResearchRAG</title>
+    <link rel="stylesheet" href="{% static 'documents/style.css' %}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+        <div class="header">
+            <p class="brand">YOUR RESEARCH WORKSPACE</p>
+            <h1>ResearchRAG</h1>
+            <p class="intro">
+                Your AI-powered Research Paper Analysis Assistant
+            </p>
+        </div>
+
+
+      
+        <div class="upload-card">
+
+            <p class="section-label">01 / UPLOAD DOCUMENT</p>
+
+            <h2>Upload Your Research Paper</h2>
+
+            <p>
+                Upload your PDF or PPTX and explore its findings,
+                methodology and conclusions.
+            </p>
+
+            <form method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+
+                <input type="file" name="pdf_file" accept=".pdf,.pptx" required>
+
+                <button type="submit" >
+                    Upload Paper</button>
+            </form>
+
+        </div>
+
+
+       
+        {% for name in request.session.pdf_names %}
+
+        <div class="pdf-name">
+            📄 {{ name }}
+        </div>
+
+        {% endfor %}
+
+
+        
+        <div class="question-card">
+
+            <p class="section-label">02 / ASK YOUR PAPER</p>
+
+            <h2>Explore Your Research</h2>
+
+            <p>
+                Ask questions and discover important information
+                from your research paper.
+            </p>
+
+            <form method="post">
+                {% csrf_token %}
+
+                <input
+                    type="text"
+                    name="question"
+                    placeholder="What is the main objective of this research?"
+                    required
+                >
+
+                <button type="submit">Ask Question</button>
+            </form>
+
+        </div>
+
+
+      
+        {% if answer %}
+
+        <div class="answer-section">
+
+            <p class="section-label">03 / AI RESPONSE</p>
+
+            <h2>Research Insights</h2>
+
+            <div class="answer">
+                {{ answer|safe }}
+            </div>
+
+        </div>
+
+        {% endif %}
+
+        {% if sources %}
+           <h3>Sources</h3>
+           {% for source in sources %}
+                <p>📄 {{ source }}</p>
+           {% endfor %}
+        {% endif %}
+
+
+       
+        <div class="footer">
+            ResearchRAG · Making research easier with AI
+        </div>
+
+    </div>
+
+</body>
+</html>
